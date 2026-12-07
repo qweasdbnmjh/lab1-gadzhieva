@@ -1,0 +1,25 @@
+{
+  "scaling_law": {
+    "64": {
+      "n_params": 403584,
+      "final_val_loss": 5.4247
+    },
+    "128": {
+      "n_params": 1200384,
+      "final_val_loss": 4.9997
+    },
+    "256": {
+      "n_params": 3973632,
+      "final_val_loss": 4.6789
+    }
+  },
+  "python_corpus": {
+    "total_code_tokens": 160821,
+    "vocab_size": 932,
+    "samples": {
+      "0": "def send ad prefix set is_{Conhastreamfaval or None alueperJSONheme_er_usestatus_qport 3preparEttpbyalssasHoassert codes WparelishoulDecopy and coding prep les set_cliSession cookie_live mp",
+      "100": "def send ( ) , \n      Conhastreamfa| = None = self ) : \n                                                        : \n      assert ( b \" \n                     ) : \n           # cookie_reve : ",
+      "400": "def send ( self , httpbin ) : \n           url = None \n                     assert auth in r . status_code = CaseInsensitiveDict ( \" all_content_assert r3_auth \" Deching_6401139590"
+    }
+  }
+}
