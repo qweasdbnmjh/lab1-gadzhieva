@@ -25,3 +25,5 @@ part-time/lectures/*/*.pptx
 
 # инструменты лектора и ассистента, см. tools/README.md
 tools/
+
+corpus_dostoevsky.txt
